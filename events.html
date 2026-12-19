@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events &amp; Conferencing | Hotel Selebi</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><strong>Hotel Selebi</strong><span>Independence Rd, Newstands</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rooms.html">Rooms</a></li>
+        <li><a href="events.html" class="active">Events &amp; Conferencing</a></li>
+        <li><a href="dining-pool.html">Dining &amp; Pool</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="tel:+2672622009" class="btn btn-outline">262 2009</a>
+        <a href="https://wa.me/26772706831" target="_blank" class="btn btn-wa">WhatsApp</a>
+        <button id="menuBtn" class="menu-btn">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Conferencing &amp; Events</h1>
+      <p>Business conferences, board briefings, gala dinners, and multi-day training sessions.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2">
+      <div>
+        <h2>Event Quote Request</h2>
+        <form class="js-booking-form" style="display:flex;flex-direction:column;gap:12px;margin-top:14px;">
+          <input type="hidden" name="service" value="Conference / Event">
+          <div class="field"><label>Contact Name</label><input type="text" name="name" required></div>
+          <div class="field"><label>Company / Ministry</label><input type="text" name="organization"></div>
+          <div class="field"><label>Event Dates</label><input type="text" name="dates" placeholder="e.g. 14-16 Jan" required></div>
+          <div class="field"><label>Delegates &amp; Room Needs</label><textarea name="notes" rows="3" required></textarea></div>
+          <div class="field">
+            <label>Send Via</label>
+            <select name="channel">
+              <option value="whatsapp">WhatsApp (+267 72 706 831)</option>
+              <option value="email">Email (hotelselebi2015@gmail.com)</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Event Inquiry</button>
+        </form>
+      </div>
+      <div>
+        <h2>Direct Desk</h2>
+        <p style="color:var(--muted);margin:10px 0 18px;">Prefer a quick verbal confirmation on hall availability before sending a purchase order?</p>
+        <div class="card-actions">
+          <a href="tel:+2672622009" class="btn btn-outline">Call Landline: +267 262 2009</a>
+          <a href="https://wa.me/26772706831?text=Conference%20package%20inquiry" target="_blank" class="btn btn-wa">WhatsApp Desk</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>Hotel Selebi</h4><p>Independence Rd, Newstands, Selebi Phikwe.</p></div>
+        <div><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="events.html">Events &amp; Conferencing</a></li><li><a href="dining-pool.html">Dining &amp; Pool</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><h4>Phone &amp; WhatsApp</h4><ul><li><a href="tel:+2672622009">+267 262 2009</a></li><li><a href="https://wa.me/26772706831" target="_blank">+267 72 706 831</a></li></ul></div>
+        <div><h4>Developer</h4><p>Axiomiq Digital Innovations (Pty) Ltd</p></div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 Hotel Selebi.</span><span>Axiomiq Digital Innovations (Pty) Ltd</span></div>
+    </div>
+  </footer>
+  <a href="https://wa.me/26772706831" target="_blank" class="wa-float">WhatsApp 72 706 831</a>
+  <script src="js/main.js"></script>
+</body>
+</html>
