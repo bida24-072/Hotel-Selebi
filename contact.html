@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Hotel Selebi</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><strong>Hotel Selebi</strong><span>Independence Rd, Newstands</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rooms.html">Rooms</a></li>
+        <li><a href="events.html">Events &amp; Conferencing</a></li>
+        <li><a href="dining-pool.html">Dining &amp; Pool</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="tel:+2672622009" class="btn btn-outline">262 2009</a>
+        <a href="https://wa.me/26772706831" target="_blank" class="btn btn-wa">WhatsApp</a>
+        <button id="menuBtn" class="menu-btn">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Contact &amp; Location</h1>
+      <p>Independence Rd, Newstands, Selebi Phikwe, Botswana.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2">
+      <div>
+        <h2>Reservations &amp; Group Quotes</h2>
+        <form class="js-booking-form" style="display:flex;flex-direction:column;gap:12px;margin-top:14px;">
+          <div class="field"><label>Name</label><input type="text" name="name" required></div>
+          <div class="field"><label>Organization</label><input type="text" name="organization"></div>
+          <div class="field">
+            <label>Inquiry Type</label>
+            <select name="service">
+              <option value="Room Booking">Room Booking</option>
+              <option value="Conference / Gala">Conference / Gala</option>
+              <option value="Corporate Account">Corporate Account</option>
+            </select>
+          </div>
+          <div class="field"><label>Dates</label><input type="text" name="dates" required></div>
+          <div class="field"><label>Message</label><textarea name="notes" rows="3" required></textarea></div>
+          <div class="field">
+            <label>Channel</label>
+            <select name="channel">
+              <option value="whatsapp">WhatsApp (+267 72 706 831)</option>
+              <option value="email">Email (hotelselebi2015@gmail.com)</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary">Send</button>
+        </form>
+      </div>
+
+      <div>
+        <h2>Direct Channels</h2>
+        <p style="margin:12px 0 6px;"><strong>Landline:</strong> <a href="tel:+2672622009">+267 262 2009</a></p>
+        <p style="margin-bottom:6px;"><strong>WhatsApp:</strong> <a href="https://wa.me/26772706831" target="_blank">+267 72 706 831</a></p>
+        <p style="margin-bottom:18px;"><strong>Email:</strong> <a href="mailto:hotelselebi2015@gmail.com">hotelselebi2015@gmail.com</a></p>
+        <iframe
+          title="Hotel Selebi Map"
+          width="100%"
+          height="280"
+          style="border:1px solid var(--border);border-radius:8px;"
+          loading="lazy"
+          src="https://maps.google.com/maps?q=Hotel%20Selebi%20Independence%20Rd%20Selebi%20Phikwe%20Botswana&t=&z=15&ie=UTF8&iwloc=&output=embed">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>Hotel Selebi</h4><p>Independence Rd, Newstands, Selebi Phikwe.</p></div>
+        <div><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="events.html">Events &amp; Conferencing</a></li><li><a href="dining-pool.html">Dining &amp; Pool</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><h4>Phone &amp; WhatsApp</h4><ul><li><a href="tel:+2672622009">+267 262 2009</a></li><li><a href="https://wa.me/26772706831" target="_blank">+267 72 706 831</a></li></ul></div>
+        <div><h4>Developer</h4><p>Axiomiq Digital Innovations (Pty) Ltd</p></div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 Hotel Selebi.</span><span>Axiomiq Digital Innovations (Pty) Ltd</span></div>
+    </div>
+  </footer>
+  <a href="https://wa.me/26772706831" target="_blank" class="wa-float">WhatsApp 72 706 831</a>
+  <script src="js/main.js"></script>
+</body>
+</html>
